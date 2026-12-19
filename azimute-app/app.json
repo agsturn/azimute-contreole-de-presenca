@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Azimute",
+    "slug": "azimute",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#121712",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.org.escoteiros.azimute"
+    },
+    "android": {
+      "package": "br.org.escoteiros.azimute",
+      "adaptiveIcon": {
+        "backgroundColor": "#121712"
+      }
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "fe233aaa-6370-4026-a0de-2a0f70062c9f"
+      }
+    }
+  }
+}
